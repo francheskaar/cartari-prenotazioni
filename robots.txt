@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dimoradeicartari.it/sitemap.xml
